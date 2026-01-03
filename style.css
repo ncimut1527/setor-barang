@@ -1,0 +1,53 @@
+body { font-family: Arial-bold, sans-serif; background: #000000;
+ margin: 2px; padding: 0; }
+ 
+.container { max-width: 400px; margin: 40px auto; background: #E1E1E1; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+ 
+h1 { text-align: center; margin-bottom: 5px; }
+ 
+.subtitle { text-align: center; font-size: 14px; color: #666; margin-bottom: 20px; }
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+ 
+input { 
+  width: 90%; 
+  padding: 10px; 
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 3px 
+  solid #001D05; }
+ 
+button { 
+  width: 100%; 
+  padding: 12px;
+  background: linear-gradient( 180deg, #34d97b, #27ae60 ); 
+  color: #fff; 
+  border: none; 
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  margin-top: 8px;
+  cursor: pointer; box-shadow: 0 6px 0 #1e8449, 0 10px 18px rgba(0,0,0,0.25);
+  transition: all 0.15s ease ;
+}
+ 
+button:active { transform: translateY(4px);
+box-shadow: 0 2px 0 #1e8449, 0 6px 10px rgba(0,0,0,0.25); }
+ 
+.footer { 
+   text-align: center;
+   font-size: 12px; 
+   color: #aaa; 
+   margin-top: 15px; }
+ 
+ @media (max-width: 360px) 
+ { .container {margin: 16px 10px;
+padding: 16px ; }
+
+h1 { font-size: 22px;}
+}
